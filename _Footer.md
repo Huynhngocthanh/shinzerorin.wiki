@@ -1,1 +1,1 @@
-https://machinelearningcoban.com/2017/10/20/fundaml_matrices/
+https://machinelearningcoban.com/2017/10/20/fundaml_matrices/ các hàm trong ma trận
